@@ -1,0 +1,59 @@
+{
+  "productName": "Global Travel Insurance Plan",
+  "productStructure": null,
+  "countries": [
+    {
+      "market": "IN",
+      "country": "India",
+      "languages": [
+        "English",
+        "Hindi"
+      ]
+    },
+    {
+      "market": "US",
+      "country": "United States",
+      "languages": [
+        "English"
+      ]
+    },
+    {
+      "market": "DE",
+      "country": "Germany",
+      "languages": [
+        "German",
+        "English"
+      ]
+    },
+    {
+      "market": "FR",
+      "country": "France",
+      "languages": [
+        "French",
+        "English"
+      ]
+    },
+    {
+      "market": "ES",
+      "country": "Spain",
+      "languages": [
+        "Spanish",
+        "English"
+      ]
+    }
+  ],
+  "plans": [],
+  "itineraryType": [],
+  "noOfPax": [],
+  "applicationDate": null,
+  "tripDuration": null,
+  "regionCode": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "baseCurrencyForDRE": [],
+  "documentName": "text1.docx",
+  "extractedAt": "2026-03-23T07:48:07.866Z"
+}
